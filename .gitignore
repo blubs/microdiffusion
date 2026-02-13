@@ -1,0 +1,5 @@
+mnist_train.gz
+mnist_labels.gz
+runs/
+generated_samples.png
+__pycache__/
